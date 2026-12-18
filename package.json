@@ -1,0 +1,52 @@
+{
+  "name": "@verticalai.com.au/cdk",
+  "version": "0.1.0",
+  "description": "AWS CDK constructs for Vertical AI voice and text agents",
+  "license": "Apache-2.0",
+  "author": "Vertical AI <hello@verticalai.com.au>",
+  "homepage": "https://docs.verticalai.com.au/docs/platform/terraform#aws-cdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/verticalau/cdk-verticalai.git"
+  },
+  "keywords": [
+    "aws-cdk",
+    "awscdk",
+    "cdk",
+    "constructs",
+    "vertical-ai",
+    "voice-agents",
+    "infrastructure-as-code"
+  ],
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib/**/*.js",
+    "lib/**/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "test:acc": "npm run build && node acceptance/run.js"
+  },
+  "peerDependencies": {
+    "aws-cdk-lib": "^2.279.0",
+    "constructs": "^10.8.1"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.1193.0",
+    "@types/node": "^22.19.0",
+    "aws-cdk-lib": "^2.279.0",
+    "constructs": "^10.8.1",
+    "typescript": "^7.1.2"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
